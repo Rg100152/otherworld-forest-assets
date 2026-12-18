@@ -60,10 +60,37 @@ python3 -m http.server 8000
 - Pure HTML, CSS, JavaScript. No framework, no backend.
 - Pillow was used to scan assets and build the catalog.
 
+## 📦 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Rg100152/otherworld-forest-assets.git
+cd otherworld-forest-assets
+```
+
+No build step is required. Open `index.html` in a browser.
+
+## 🧪 Usage
+
+- Browse by category from the home page.
+- Use the Gallery to search all 854 images.
+- Click any card to view details and download the PNG.
+
+## 🤝 Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Pull requests are welcome.
+
 ## 📜 License
 
-CC0 1.0 Universal / MIT — free to use, remix, redistribute.
+This project is released under the MIT License. See [LICENSE](LICENSE).
+
+The assets are CC0 / MIT — free to use, remix, redistribute.
 
 ## 👨‍💻 Developer
 
 **Raj Gautam**
+
+## 📬 Contact
+
+Open an issue on GitHub for questions or suggestions.
