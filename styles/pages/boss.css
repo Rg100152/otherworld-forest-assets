@@ -1,0 +1,26 @@
+.boss-attacks { margin-top: 24px; padding-top: 24px; border-top: 2px dashed var(--ink-soft); }
+.boss-attacks h3 { font-family: var(--font-head); font-size: 20px; margin-bottom: 12px; }
+.attack-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.attack-frame {
+  background: var(--cream); border: 2px solid var(--ink);
+  border-radius: 10px; padding: 12px; text-align: center;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+.attack-frame img { max-height: 100px; margin: 0 auto 8px; image-rendering: pixelated; }
+.attack-frame .label { font-family: var(--font-head); font-size: 13px; font-weight: 700; }
+.attack-frame .label.tele { color: #D4A017; }
+.attack-frame .label.atk  { color: var(--red); }
+.attack-frame .label.cool { color: var(--teal-dark); }
+
+.crystal-link-card {
+  margin-top: 20px; display: flex; align-items: center; gap: 16px;
+  padding: 16px; background: var(--cream);
+  border: 2.5px solid var(--ink); border-radius: var(--radius);
+  box-shadow: var(--shadow); color: var(--ink); transition: transform 0.1s;
+}
+.crystal-link-card:hover { transform: translate(-2px,-2px); }
+.crystal-link-card img { width: 64px; height: 64px; object-fit: contain; }
+.crystal-link-card strong { font-family: var(--font-head); font-size: 16px; display: block; }
+.crystal-link-card span { font-size: 13px; color: var(--ink-soft); font-weight: 600; }
+
+@media (max-width: 900px) { .attack-grid { grid-template-columns: 1fr; } }
